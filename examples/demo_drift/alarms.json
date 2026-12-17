@@ -1,0 +1,726 @@
+{
+  "summary": {
+    "chart": "xbar_r",
+    "subgroups": 100,
+    "phase1": 25,
+    "phase1_excluded": [],
+    "alarms": 84,
+    "first_alarm": {
+      "mean": 52,
+      "spread": 50,
+      "cusum": 51,
+      "ewma": 40
+    },
+    "cpk": 1.527
+  },
+  "limits": {
+    "chart": "xbar_r",
+    "n": 5,
+    "mean": {
+      "center": 500.080608,
+      "lcl": 499.2253725627863,
+      "ucl": 500.9358434372137
+    },
+    "spread": {
+      "center": 1.4827200000000016,
+      "lcl": 0.0,
+      "ucl": 3.135002992261396
+    },
+    "sigma_within": 0.637454858125538,
+    "subgroups_used": 25,
+    "excluded": []
+  },
+  "capability": {
+    "n_obs": 125,
+    "mean": 500.080608,
+    "sigma_within": 0.637454858125538,
+    "sigma_overall": 0.6086777564736593,
+    "lsl": 497.0,
+    "usl": 503.0,
+    "cp": 1.5687385345850855,
+    "cpk": 1.5265875759864824,
+    "pp": 1.6429054444069788,
+    "ppk": 1.5987616703860685,
+    "cpk_ci": [
+      1.3278087298227343,
+      1.7253664221502305
+    ],
+    "ppm_expected": 3.0010936589164317,
+    "ppm_observed": 0.0,
+    "verdict": "capable"
+  },
+  "alarms": [
+    {
+      "index": 40,
+      "detector": "ewma",
+      "rule": null,
+      "direction": "up",
+      "value": 500.6426,
+      "message": "EWMA crossed its upper limit"
+    },
+    {
+      "index": 50,
+      "detector": "spread",
+      "rule": 1,
+      "direction": "up",
+      "value": 3.209000000000003,
+      "message": "R chart: point above UCL (3.14)"
+    },
+    {
+      "index": 51,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 500.75200000000007,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 51,
+      "detector": "ewma",
+      "rule": null,
+      "direction": "up",
+      "value": 500.75200000000007,
+      "message": "EWMA crossed its upper limit"
+    },
+    {
+      "index": 52,
+      "detector": "mean",
+      "rule": 5,
+      "direction": "up",
+      "value": 500.82579999999996,
+      "message": "X\u0304 chart: 2 of 3 points beyond 2\u03c3 on the same side"
+    },
+    {
+      "index": 54,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.02400000000006,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 54,
+      "detector": "mean",
+      "rule": 2,
+      "direction": "up",
+      "value": 501.02400000000006,
+      "message": "X\u0304 chart: 9 points in a row on the same side of the center line"
+    },
+    {
+      "index": 54,
+      "detector": "mean",
+      "rule": 6,
+      "direction": "up",
+      "value": 501.02400000000006,
+      "message": "X\u0304 chart: 4 of 5 points beyond 1\u03c3 on the same side"
+    },
+    {
+      "index": 54,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.02400000000006,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 57,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.08360000000005,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 57,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.08360000000005,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 58,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.32019999999994,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 59,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.0294,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 59,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.0294,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 60,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.1932,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 61,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.22520000000003,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 61,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.22520000000003,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 62,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.1612,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 63,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 500.9716,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 63,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 500.9716,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 64,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.30820000000006,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 65,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.5262000000001,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 65,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.5262000000001,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 66,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 500.99320000000006,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 67,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.6382,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 67,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.6382,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 68,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.6946,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 68,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.6946,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 69,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.486,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 70,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.3538,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 70,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.3538,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 71,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.5554,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 72,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.773,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 72,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.773,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 73,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.4309999999999,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 74,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.3518,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 74,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.3518,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 75,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.7776,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 75,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.7776,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 76,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.5786,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 77,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.0838,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 77,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.0838,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 78,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.4632,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 79,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.67120000000006,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 79,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.67120000000006,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 80,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.122,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 80,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.122,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 81,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.57579999999996,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 82,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.37120000000004,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 82,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.37120000000004,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 83,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.35239999999993,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 83,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.35239999999993,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 84,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.788,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 84,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.788,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 85,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.0488,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 85,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.0488,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 86,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.7898,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 86,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.7898,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 87,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.9384,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 87,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.9384,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 88,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.2868,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 88,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.2868,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 89,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.1898,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 89,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.1898,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 90,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.2320000000001,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 90,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.2320000000001,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 91,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.15199999999993,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 91,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.15199999999993,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 92,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.2596,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 92,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.2596,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 93,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 501.8932,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 93,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 501.8932,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 94,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.33239999999995,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 94,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.33239999999995,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 95,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.2052,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 95,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.2052,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 96,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.9204,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 96,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.9204,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 97,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.0487999999999,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 97,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.0487999999999,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 98,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.6088,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 98,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.6088,
+      "message": "CUSUM signal: sustained upward shift"
+    },
+    {
+      "index": 99,
+      "detector": "mean",
+      "rule": 1,
+      "direction": "up",
+      "value": 502.24300000000005,
+      "message": "X\u0304 chart: 1 point beyond 3\u03c3"
+    },
+    {
+      "index": 99,
+      "detector": "cusum",
+      "rule": null,
+      "direction": "up",
+      "value": 502.24300000000005,
+      "message": "CUSUM signal: sustained upward shift"
+    }
+  ]
+}
